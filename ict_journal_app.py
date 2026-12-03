@@ -247,12 +247,12 @@ with tab1:
             conn.commit()
             conn.close()
 
-                 st.success("Screenshot saved and linked to MySQL!")
-                 st.image(save_path, use_container_width=True)
+            st.success("Screenshot saved and linked to MySQL!")
+            st.image(save_path, use_container_width=True)
         elif pd.notna(trade["screenshot_path"]) and (str(trade["screenshot_path"]).startswith("http") or os.path.exists(str(trade["screenshot_path"]))): 
-                 st.image(str(trade["screenshot_path"]), use_container_width=True)
+            st.image(str(trade["screenshot_path"]), use_container_width=True)
         else:
-                 st.info("No screenshot linked yet.Upload one above to view it side_by_side.")
+            st.info("No screenshot linked yet.Upload one above to view it side_by_side.")
 
                  
     st.divider()
