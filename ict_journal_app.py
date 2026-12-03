@@ -241,7 +241,7 @@ with tab1:
             sav_path = res["secure_url"]
              
 
-                 conn = get_connection()
+            conn = get_connection()
                  cursor = conn.cursor()
                  cursor.execute("UPDATE real_trades SET screenshot_path = %s WHERE trade_id = %s", (save_path, int(trade["trade_id"])))
                  conn.commit()
