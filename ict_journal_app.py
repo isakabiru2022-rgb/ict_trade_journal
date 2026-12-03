@@ -242,10 +242,10 @@ with tab1:
              
 
             conn = get_connection()
-                 cursor = conn.cursor()
-                 cursor.execute("UPDATE real_trades SET screenshot_path = %s WHERE trade_id = %s", (save_path, int(trade["trade_id"])))
-                 conn.commit()
-                 conn.close()
+            cursor = conn.cursor()
+            cursor.execute("UPDATE real_trades SET screenshot_path = %s WHERE trade_id = %s", (save_path, int(trade["trade_id"])))
+            conn.commit()
+            conn.close()
 
                  st.success("Screenshot saved and linked to MySQL!")
                  st.image(save_path, use_container_width=True)
