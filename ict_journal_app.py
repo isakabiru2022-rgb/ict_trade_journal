@@ -3,7 +3,7 @@ import io
 import zipfile
 import calendar
 import cloudinary
-import cloudinary.updloader
+import cloudinary.uploader
 import streamlit as st
 import pandas as pd
 import mysql.connector
