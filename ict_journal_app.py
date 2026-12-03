@@ -237,8 +237,8 @@ with tab1:
                 api_secrets=st.secrets["CLOUD_API_SECRET"],
                 secure=True
             )
-            res = cloudinary.uploader.upload(uploaded, folder="ict_journal_charts")
-            sav_path = res["secure_url"]
+                 res = cloudinary.uploader.upload(uploaded, folder="ict_journal_charts")
+                 sav_path = res["secure_url"]
              
 
                  conn = get_connection()
