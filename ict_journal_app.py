@@ -2,6 +2,7 @@ import os
 import io
 import zipfile
 import calendar
+import streamlit as st
 import cloudinary
 import cloudinary.uploader
 cloudinary.config(
@@ -10,7 +11,6 @@ cloudinary.config(
     api_secret=st.secrets["CLOUDINARY_API_SECRET"],
     secure=True,
 )
-import streamlit as st
 import pandas as pd
 import mysql.connector
 from PIL import Image
