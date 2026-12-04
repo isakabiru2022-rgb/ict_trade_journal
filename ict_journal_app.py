@@ -4,6 +4,12 @@ import zipfile
 import calendar
 import cloudinary
 import cloudinary.uploader
+cloudinary.config(
+    cloud_name=st.secrets["CLOUDINARY_CLOUD_NAME"],
+    api_key=st.secrets["CLOUDINARY_API_KEY"],
+    api_secret=st.secrets["CLOUDINARY_API_SECRET"],
+    secure=True,
+)
 import streamlit as st
 import pandas as pd
 import mysql.connector
