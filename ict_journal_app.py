@@ -238,7 +238,7 @@ with tab1:
 
         if uploaded is not None:
             cloudinary.config(
-                cloud_name=st.secrets["CLOUD_NAME"],
+                cloud_name=st.secrets["CLOUD_CLOUD_NAME"],
                 api_key=st.secrets["CLOUD_API_KEY"],
                 api_secrets=st.secrets["CLOUD_API_SECRET"],
                 secure=True
