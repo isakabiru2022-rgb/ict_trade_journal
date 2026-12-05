@@ -249,7 +249,7 @@ with tab1:
 
             conn = get_connection()
             cursor = conn.cursor()
-            cursor.execute("UPDATE real_trades SET screenshot_path = %s WHERE trade_id = %s", (yes["secure_url"], int(trade["trade_id"])))
+            cursor.execute("UPDATE real_trades SET screenshot_path = %s WHERE trade_id = %s", (res["secure_url"], int(trade["trade_id"])))
             conn.commit()
             conn.close()
 
