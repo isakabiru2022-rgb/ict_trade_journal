@@ -254,7 +254,7 @@ with tab1:
             conn.close()
 
             st.success("Screenshot saved and linked to MySQL!")
-            st.image(save_path, use_container_width=True)
+            st.image(res["secure_url"], use_container_width=True)
         elif pd.notna(trade["screenshot_path"]) and (str(trade["screenshot_path"]).startswith("http") or os.path.exists(str(trade["screenshot_path"]))): 
             st.image(str(trade["screenshot_path"]), use_container_width=True)
         else:
